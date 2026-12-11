@@ -1,0 +1,10 @@
+{
+  "name": "DIA DE SORTE PRO VINNY",
+  "short_name": "Dia de Sorte Vinny",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0f18",
+  "theme_color": "#10131d",
+  "description": "Análise estatística e gerador de jogos do Dia de Sorte.",
+  "icons": []
+}
